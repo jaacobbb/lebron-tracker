@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- stylized silhouette: crown + headband + #23 jersey (alert, bright + basketball) -->
+  <!-- crown -->
+  <polygon points="31,20 36,9 42,17 48,6 54,17 60,9 65,20" fill="#FDB927"/>
+  <rect x="30" y="19" width="36" height="4" rx="2" fill="#FDB927"/>
+  <circle cx="36" cy="9" r="2" fill="#ffe08a"/>
+  <circle cx="48" cy="6" r="2.4" fill="#ffe08a"/>
+  <circle cx="60" cy="9" r="2" fill="#ffe08a"/>
+  <!-- head -->
+  <circle cx="48" cy="35" r="11" fill="#2b2c38"/>
+  <!-- headband -->
+  <rect x="37" y="28" width="22" height="5" rx="2.5" fill="#f2f2f7"/>
+  <!-- shoulders + jersey -->
+  <path d="M28 90 L33 53 Q40 45 48 45 Q56 45 63 53 L68 90 Z" fill="#552583"/>
+  <!-- jersey trim -->
+  <path d="M33 53 Q40 45 48 45 Q56 45 63 53 L61 57 Q48 50 35 57 Z" fill="#FDB927" opacity="0.85"/>
+  <!-- number -->
+  <text x="48" y="78" font-family="Arial Black, Arial, sans-serif" font-size="20" font-weight="900" fill="#FDB927" text-anchor="middle">23</text>
+  <!-- basketball -->
+  <g transform="translate(74,16)">
+    <circle r="8" fill="#e2711d"/>
+    <path d="M-8 0 H8 M0 -8 V8 M-5.7 -5.7 Q0 0 5.7 5.7 M5.7 -5.7 Q0 0 -5.7 5.7" stroke="#7a3c0d" stroke-width="1.1" fill="none"/>
+  </g>
+</svg>

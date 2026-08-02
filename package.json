@@ -1,0 +1,26 @@
+{
+  "name": "lebron-tracker",
+  "version": "1.0.0",
+  "description": "Always-on-top LeBron widget that tracks running Claude Code instances and focuses the right Cursor window",
+  "license": "MIT",
+  "author": "jaacobbb",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jaacobbb/lebron-tracker.git"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "install-hooks": "node install-hooks.js",
+    "uninstall-hooks": "node install-hooks.js --uninstall"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
